@@ -1,9 +1,9 @@
 (er)=
 # Guide for Ethical Research
 
-***This guide covers topics related to ethical aspects in data science.***
+***This guide covers topics related to ethical aspects in data science, research, and work involving data.***
 
-Data scientists make data-driven decisions that require the collection of data and model building approaches that can have serious implications for health, security, politics, society and everything associated with them.
+Data practitioners make data-driven decisions that require the collection of data and model building approaches that can have serious implications for health, security, politics, society and everything associated with them.
 Researchers or any kind of stakeholders in data science have an obligation to consider the ethical standards and their impact of people's lives {cite:ps}`Loyola2020Ethics`.
 
 ```{figure} ../../figures/ethics.*
@@ -14,6 +14,6 @@ alt: An illustration of a wooden judge hammer labeled with law is hitting a plan
 Research Ethics. _The Turing Way_ project illustration by Scriberia. Used under a CC-BY 4.0 licence. DOI: [10.5281/zenodo.3332807](https://doi.org/10.5281/zenodo.3332807).
 ```
 
-In this guide, we invite discussions and guidance on ethical considerations that a data scientist should keep in mind to ensure not only that their work maintains a high level of moral integrity, but also that their work is carried out at the highest scientific standards.
+In this guide, we invite discussions and guidance on ethical considerations that a data practitioner should keep in mind to ensure not only that their work maintains a high level of moral integrity, but also that their work is carried out at the highest scientific standards.
 
 Check out our [contributing guidelines](#ch-contributing) to get involved.

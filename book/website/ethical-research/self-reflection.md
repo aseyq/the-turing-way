@@ -30,9 +30,9 @@ Self Reflection. _The Turing Way_ project illustration by Scriberia. Used under 
 (er-self-reflection-motivation)=
 ## Motivation and Background
 
-As data scientists, we may not always see ourselves as people with much power. 
+As data practitioners, we may not always see ourselves as people with much power. 
 However, we are constantly creating tools and technologies that alter the course of many people's lives. 
-In that sense, we have a **lot** of power, and with it comes responsibility for working towards justice and equality in our data science work. 
+In that sense, we have a **lot** of power, and with it comes responsibility for working towards justice and equality through our work with data. 
 
 We know we must be aware of fairness and bias in data science and AI, but the tools we make do not passively inherit these features - they are built into systems by decisions we make. 
 By being aware of the kinds of biases we hold, we can do more to challenge them and create data science technologies that help people rather than harming them. 
