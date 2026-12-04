@@ -846,8 +846,8 @@ project:
               title: Further Recommendations
         - file: ethical-research/social-data.md
           title: Research Ethics for Social Data
-        - file: ethical-research/behavioral-data.md
-          title: Research Ethics for Behavioral Data
+        - file: ethical-research/behavioural-data.md
+          title: Research Ethics for Behavioural Data
         - file: ethical-research/data-feminism.md
           title: Data Feminism
           children:
